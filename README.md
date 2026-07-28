@@ -3,4 +3,4 @@ In this lab I used Active Directory to create a new hire's account and also set 
 Step 1 : In the VM, in server manager, I selected Tools> Active Directory Users and Computers
 ![image alt](https://github.com/Garnaud05/Active-Directory-Lab-1/blob/main/Screenshot%20(6).png?raw=true)
 Step 2 : I right clicked the required OU and selected New> User
-![image alt]()
+![image alt](https://github.com/Garnaud05/Active-Directory-Lab-1/blob/main/Screenshot%20(9).png?raw=true)
