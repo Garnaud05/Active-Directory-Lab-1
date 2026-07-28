@@ -10,3 +10,4 @@ Step 3 : I created the user account in the provided departmental OU
 Step 4 : I configured the following for the temporary employee : 
 Password (must change after the first logon) / I limited the logon Hours from 8:00 a.m to 5:00 p.m from Monday to Friday 
 / I set the user account to expire on December 31st of the current year
+[image alt](https://github.com/Garnaud05/Active-Directory-Lab-1/blob/main/Screenshot%20(12).png?raw=true0)
