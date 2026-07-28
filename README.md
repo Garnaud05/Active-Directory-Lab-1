@@ -7,6 +7,6 @@ Step 2 : I right clicked the required OU and selected New> User
 ![image alt](https://github.com/Garnaud05/Active-Directory-Lab-1/blob/main/Screenshot%20(10).png?raw=true)
 Step 3 : I created the user account in the provided departmental OU
 ![image alt](https://github.com/Garnaud05/Active-Directory-Lab-1/blob/main/Screenshot%20(11).png?raw=true)
-Step 4 : I confgured the following for the temporary employee : 
+Step 4 : I configured the following for the temporary employee : 
 Password (must change after the first logon) / I limited the logon Hours from 8:00 a.m to 5:00 p.m from Monday to Friday 
-I set the user account to expire on December 31st of the current year
+/ I set the user account to expire on December 31st of the current year
