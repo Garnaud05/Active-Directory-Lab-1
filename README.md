@@ -5,4 +5,5 @@ Step 1 : In the VM, in server manager, I selected Tools> Active Directory Users 
 Step 2 : I right clicked the required OU and selected New> User 
 ![image alt](https://github.com/Garnaud05/Active-Directory-Lab-1/blob/main/Screenshot%20(9).png?raw=true)
 ![image alt](https://github.com/Garnaud05/Active-Directory-Lab-1/blob/main/Screenshot%20(10).png?raw=true)
-
+Step 3 : I created the user account in the provided departmental OU
+![image alt]()
